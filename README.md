@@ -6,7 +6,7 @@ I build software for parts distributors, ship designers and editorial teams. My 
 
 ### Selected systems
 
-[18 video walkthroughs](https://redwick.ru/cv/?lang=en#projects) · [AI and technical SEO](https://redwick.ru/cv/?lang=en#technology)
+[16 projects and 15 videos](https://redwick.ru/cv/?lang=en#projects) · [AI and technical SEO](https://redwick.ru/cv/?lang=en#technology)
 
 | | |
 | :--- | :--- |
@@ -14,8 +14,7 @@ I build software for parts distributors, ship designers and editorial teams. My 
 | [**Djarviss**](https://redwick.ru/cv/projects/djarviss?lang=en) | Project management, procurement, logistics, financial reconciliation and AI-assisted mail review. |
 | [**Timpton**](https://redwick.ru/cv/projects/timpton?lang=en) | Dealer inventory, digital vehicle passports, parts diagrams and maintenance history. |
 | [**The Eurasian**](https://redwick.ru/cv/projects/eurasian?lang=en) | Multilingual publishing, a magazine archive, news sitemaps and server-rendered articles. |
-| [**MSCAD**](https://redwick.ru/cv/projects/mscad?lang=en#demo) | C# commands for drawing annotations, solid sections, specifications and batch PDF export. |
-| [**AutoCAD**](https://redwick.ru/cv/projects/autocad?lang=en#demo) | Piping annotations and item numbering in AutoCAD and GstarCAD. |
+| [**MSCAD**](https://redwick.ru/cv/projects/mscad?lang=en#demo) | AutoCAD and GstarCAD command library for design bureaus, covering drawings, hull parts, solid sections, specifications and batch PDF export. |
 | [**DeepSea**](https://redwick.ru/cv/projects/deepsea?lang=en#demo) | A design bureau's engineering records, 3D inspection and team calendar. |
 | [**SpySee**](https://redwick.ru/cv/projects/spysee?lang=en#demo) | Workstation activity review and file access monitoring. |
 | [**Charoit Design**](https://redwick.ru/cv/projects/charoit-design?lang=en#demo) | Public landing page for a ship design bureau. |
