@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+  <title id="title">Bogdan Isaev. Full-stack engineering, technical SEO and applied AI.</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9a9d97" opacity=".45"/></pattern>
+    <clipPath id="frame"><rect width="1200" height="340" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="#191c1b" d="M0 0h1200v340H0z"/>
+    <path fill="url(#grid)" d="M720 0h480v340H720z"/>
+    <g transform="translate(960 170)">
+      <g fill="none" stroke="#82837e"><circle r="202" stroke-dasharray="3 9"/><circle r="149"/><path d="M-224 0h448M0-180v360M-150-150l300 300M-150 150l300-300"/></g>
+      <circle r="116" fill="#ff572a"/>
+      <g transform="rotate(-12)" fill="none" stroke="#161918" stroke-width="14"><path d="M-43-36l-37 36 37 36M43-36l37 36-37 36M20-62l-40 124"/></g>
+      <circle cx="149" r="8" fill="#f8f8f5"/><circle cx="-105" cy="105" r="7" fill="#ff572a"/>
+    </g>
+    <circle cx="64" cy="68" r="7" fill="#ff572a"/>
+    <text x="84" y="75" font-family="monospace" font-size="19" letter-spacing="3" fill="#cfd2cd">SAINT PETERSBURG</text>
+    <text x="54" y="178" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="92" letter-spacing="-5" fill="#f8f8f5">Bogdan Isaev<tspan fill="#ff572a">.</tspan></text>
+    <text x="60" y="238" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="bold" fill="#f8f8f5">Lead / Senior Full-stack Developer</text>
+    <text x="60" y="287" font-family="monospace" font-size="21" fill="#cfd2cd">Industrial systems   /   Applied AI   /   Technical SEO</text>
+  </g>
+</svg>

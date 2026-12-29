@@ -1,46 +1,41 @@
-# 🚀 Quick-Start Project Samples
+![Bogdan Isaev, Lead and Senior Full-stack Developer](./profile.svg)
 
-Hi there! 👋 This is my curated list of sample repositories to kickstart your projects. Each one is a functional boilerplate with a specific set of features.
+[Portfolio](https://redwick.ru/cv/?lang=en) · [Résumé](https://redwick.ru/cv/Isaev_Bogdan.pdf) · [IT infrastructure](https://redwick.ru/cv/it?lang=en) · [Telegram](https://t.me/redwickel)
 
----
+I build software for parts distributors, ship designers and editorial teams. My work spans Rust and Scala services, Angular interfaces, CAD automation and the infrastructure that runs them. I integrate OpenAI API and OpenRouter, build document search with source links and implement technical SEO for large catalogs and multilingual publications.
 
-## 📚 By Technology
+### Selected systems
 
-### 🅰️ Angular
-- **[🔐 Angular Keycloak SSO](https://github.com/redwick/angular-keycloak.git)**  
-  A sample demonstrating SSO integration using Keycloak, featuring an HTTP Interceptor and Auth Guard for route protection.
-- *📝 Angular Proxy Configuration (Coming Soon)*
-- *🎥 Custom Video Player Component (Coming Soon)*
+| | |
+| :--- | :--- |
+| [**KVAD78**](https://redwick.ru/cv/projects/kvad?lang=en) | Photo-assisted parts lookup, tire, wheel and battery catalogs, supplier imports and search indexing. |
+| [**Djarviss**](https://redwick.ru/cv/projects/djarviss?lang=en) | Project management, procurement, logistics, financial reconciliation and AI-assisted mail review. |
+| [**Timpton**](https://redwick.ru/cv/projects/timpton?lang=en) | Dealer inventory, digital vehicle passports, parts diagrams and maintenance history. |
+| [**The Eurasian**](https://redwick.ru/cv/projects/eurasian?lang=en) | Multilingual publishing, a magazine archive, news sitemaps and server-rendered articles. |
+| [**MSCAD**](https://redwick.ru/cv/projects/mscad?lang=en) | C# commands for drawing annotations, solid sections, specifications and batch PDF export. |
 
-### ⚡ Scala (Akka/Pekko)
-- **[🌐 Basic HTTP Service](https://github.com/redwick/scala-http-service-basic)**  
-  A foundational HTTP service built with Akka/Pekko, Circe for JSON, and Docker configuration.
-- **[🔐 HTTP Service with Keycloak](https://github.com/redwick/scala-http-service-keycloak)**  
-  Extends the basic service with Keycloak-based authentication and authorization.
-- **[☁️ HTTP Service with AWS S3](https://github.com/redwick/scala-http-service-aws-s3)**  
-  A service showcasing integration with AWS S3 for cloud file operations.
-- **[📧 Full-Featured HTTP Service](https://github.com/redwick/scala-http-service)**  
-  A comprehensive example including a mail client, PostgreSQL with HikariCP & Slick, and Circe.
+### Quick-start projects
 
-### 🦀 Rust
-- *🌐 Basic HTTP Service (Coming Soon)*
-- *🗄️ HTTP Service with PostgreSQL (Coming Soon)*
-- *🤖 Telegram Bot (Coming Soon)*
-- **[🔄 Auto-Deploy Angular Service](https://github.com/redwick/rust-deploy-web)**  
-  Monitors GitHub for new releases, automatically pulls, builds Angular apps, and sends Telegram notifications.
-- **[🚀 Remote Server Deployer](https://github.com/redwick/rust-deploy-server)**  
-  Executes deployment scripts (.sh) on remote servers when it detects updates in GitHub repositories.
-- **[⌨️ Windows Hotkey Manager](https://github.com/redwick/hk)**  
-  A Windows service for managing custom keyboard hotkeys and shortcuts.
+[**Engineering starters**](https://github.com/redwick/engineering-starters) contains eight small projects. Each example has its own instructions and can run independently.
 
-### 🟢 NestJS
-- **[📧 Mail Service & File Server](https://github.com/redwick/nestjs-mail-service)**  
-  A NestJS HTTP service featuring a mail client and a built-in file server.
+| Project | Stack | Example |
+| :--- | :--- | :--- |
+| [Parts catalog API](https://github.com/redwick/engineering-starters/tree/main/rust-catalog) | Rust / Axum | Look up a part by SKU in memory or PostgreSQL. |
+| [Model client](https://github.com/redwick/engineering-starters/tree/main/typescript-models) | TypeScript | Send prompts through an OpenAI-compatible provider with timeouts and response validation. |
+| [Supplier import](https://github.com/redwick/engineering-starters/tree/main/python-import) | Python / SQLite | Normalize stock lists and roll back invalid CSV batches. |
+| [Sitemap builder](https://github.com/redwick/engineering-starters/tree/main/go-sitemap) | Go | Validate and deduplicate catalog URLs before writing XML. |
+| [Video review](https://github.com/redwick/engineering-starters/tree/main/angular-video) | Angular | Play local video, seek and switch files without uploading. |
+| [CAD measurements](https://github.com/redwick/engineering-starters/tree/main/csharp-dxf) | C# / .NET | Read ASCII DXF and sum projected line lengths by layer. |
+| [Stock replenishment](https://github.com/redwick/engineering-starters/tree/main/java-reorder) | Java | Compute order quantities from lead time, demand and reserve. |
+| [Telegram command router](https://github.com/redwick/engineering-starters/tree/main/rust-telegram) | Rust | Turn JSON updates into reply payloads offline. |
 
----
+### More repositories
 
-## 🛠️ Other Useful Tools
+| Area | Projects |
+| :--- | :--- |
+| Angular | [Keycloak SSO](https://github.com/redwick/angular-keycloak) · [Development proxy](https://github.com/redwick/angular-proxy-example) |
+| Scala / Pekko | [HTTP basics](https://github.com/redwick/scala-http-service-basic) · [Keycloak](https://github.com/redwick/scala-http-service-keycloak) · [S3](https://github.com/redwick/scala-http-service-aws-s3) · [Database and mail](https://github.com/redwick/scala-http-service) |
+| NestJS | [Mail and file service](https://github.com/redwick/nestjs-mail-service) |
+| C# | [Clickable QR codes in PDF](https://github.com/redwick/qr-code-to-href) |
 
-### ⚙️ C#
-- **[📄 QR Code PDF Linker](https://github.com/redwick/qr-code-to-href)**  
-  A utility tool that finds all QR codes in a PDF document and converts them into clickable hyperlinks.
+[Портфолио на русском](https://redwick.ru/cv/?lang=ru) · [Резюме](https://redwick.ru/cv/Исаев_Богдан.pdf)
