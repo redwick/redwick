@@ -6,13 +6,20 @@ I build software for parts distributors, ship designers and editorial teams. My 
 
 ### Selected systems
 
+[18 video walkthroughs](https://redwick.ru/cv/?lang=en#projects) · [AI and technical SEO](https://redwick.ru/cv/?lang=en#technology)
+
 | | |
 | :--- | :--- |
 | [**KVAD78**](https://redwick.ru/cv/projects/kvad?lang=en) | Photo-assisted parts lookup, tire, wheel and battery catalogs, supplier imports and search indexing. |
 | [**Djarviss**](https://redwick.ru/cv/projects/djarviss?lang=en) | Project management, procurement, logistics, financial reconciliation and AI-assisted mail review. |
 | [**Timpton**](https://redwick.ru/cv/projects/timpton?lang=en) | Dealer inventory, digital vehicle passports, parts diagrams and maintenance history. |
 | [**The Eurasian**](https://redwick.ru/cv/projects/eurasian?lang=en) | Multilingual publishing, a magazine archive, news sitemaps and server-rendered articles. |
-| [**MSCAD**](https://redwick.ru/cv/projects/mscad?lang=en) | C# commands for drawing annotations, solid sections, specifications and batch PDF export. |
+| [**MSCAD**](https://redwick.ru/cv/projects/mscad?lang=en#demo) | C# commands for drawing annotations, solid sections, specifications and batch PDF export. |
+| [**AutoCAD**](https://redwick.ru/cv/projects/autocad?lang=en#demo) | Piping annotations and item numbering in AutoCAD and GstarCAD. |
+| [**DeepSea**](https://redwick.ru/cv/projects/deepsea?lang=en#demo) | A design bureau's engineering records, 3D inspection and team calendar. |
+| [**SpySee**](https://redwick.ru/cv/projects/spysee?lang=en#demo) | Workstation activity review and file access monitoring. |
+| [**Charoit Design**](https://redwick.ru/cv/projects/charoit-design?lang=en#demo) | Public landing page for a ship design bureau. |
+| [**Charoit Projects**](https://redwick.ru/cv/projects/charoit?lang=en#demo) | Engineering projects, a Kanban board, drawing revisions and a client portal. |
 
 ### Quick-start projects
 
@@ -36,6 +43,5 @@ I build software for parts distributors, ship designers and editorial teams. My 
 | Angular | [Keycloak SSO](https://github.com/redwick/angular-keycloak) · [Development proxy](https://github.com/redwick/angular-proxy-example) |
 | Scala / Pekko | [HTTP basics](https://github.com/redwick/scala-http-service-basic) · [Keycloak](https://github.com/redwick/scala-http-service-keycloak) · [S3](https://github.com/redwick/scala-http-service-aws-s3) · [Database and mail](https://github.com/redwick/scala-http-service) |
 | NestJS | [Mail and file service](https://github.com/redwick/nestjs-mail-service) |
-| C# | [Clickable QR codes in PDF](https://github.com/redwick/qr-code-to-href) |
 
 [Портфолио на русском](https://redwick.ru/cv/?lang=ru) · [Резюме](https://redwick.ru/cv/Исаев_Богдан.pdf)
